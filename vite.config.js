@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/repository-name/',  // GitHub repo nomingiz bilan almashtiring
+  base: '/press_service/',
   plugins: [react(), tailwindcss(),],
 })
